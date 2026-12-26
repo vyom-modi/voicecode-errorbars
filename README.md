@@ -6,6 +6,8 @@ VoiceCodeBench asks whether a speech-to-text system writes down exact details (e
 
 Everything is in one notebook: [`voicecode_errorbars.ipynb`](voicecode_errorbars.ipynb).
 
+The findings are written up in plain language in the article [How much of a speech-to-text leaderboard is real?](https://vyom-modi.medium.com/how-much-of-a-speech-to-text-leaderboard-is-real-20dfa836f2bd).
+
 ## What it finds
 
 **The top three cannot be told apart.** Two systems get 206 of 300 recordings fully right and a third gets 203. On the recordings where the top two disagree the split is 25 to 25, and the differences among the three are within about 5 points either way. Each score carries a margin of about 5.6 points. Among the 22 systems with complete transcripts there are 231 pairs: a strict correction (Holm) separates 111 and leaves 120, and a looser one (Benjamini-Hochberg) separates 152.
