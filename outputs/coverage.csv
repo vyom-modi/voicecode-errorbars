@@ -1,0 +1,24 @@
+system,mode,run date,words vs script (median),recordings under half length,empty
+inworld_stt_1_streaming,streaming,2026-07-28,0.37,231,0
+assemblyai_universal_3_5_pro,batch,2026-09-29,0.76,0,0
+assemblyai_universal_3_6_pro_streaming,streaming,2026-09-29,0.76,0,0
+modal_inkling,batch,2026-07-17,0.76,0,0
+elevenlabs_scribe_v2_realtime_streaming,streaming,2026-05-15,0.77,1,0
+google_cloud_chirp_3,batch,2026-05-15,0.78,0,0
+whisper_large_v3,batch,2026-05-15,0.79,0,0
+mistral_voxtral_mini_transcribe_realtime_streaming,streaming,2026-10-09,0.79,1,0
+google_cloud_chirp_3_streaming,streaming,2026-05-15,0.79,0,0
+mistral_voxtral_mini_transcribe_2,batch,2026-10-09,0.79,0,0
+modal_nvidia_parakeet_tdt_0_6b_v3,batch,2026-07-24,0.82,2,0
+xai_grok_voice_transcribe_2_0,batch,2026-10-08,0.82,0,0
+amazon_transcribe_streaming,streaming,2026-05-15,0.83,0,0
+cartesia_ink_2_streaming,streaming,2026-09-01,0.83,0,0
+xai_grok_voice_transcribe_2_0_streaming,streaming,2026-10-08,0.83,0,0
+openai_gpt_transcribe,batch,2026-09-01,0.84,0,0
+elevenlabs_scribe_v2,batch,2026-05-15,0.86,0,0
+meta_muse_voice_transcribe_1_0_streaming,streaming,2026-09-01,0.9,0,0
+meta_muse_voice_transcribe_1_0,batch,2026-09-01,0.9,0,0
+inworld_stt_1,batch,2026-07-28,0.98,0,0
+openai_gpt_live_transcribe_streaming,streaming,2026-09-01,0.98,0,0
+deepgram_nova3_streaming,streaming,2026-05-15,1.0,0,0
+deepgram_nova3,batch,2026-05-15,1.01,0,0

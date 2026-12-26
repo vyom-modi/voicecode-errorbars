@@ -1,0 +1,49 @@
+source,file,bytes,hash,hash kind,verified
+GitHub,baselines/predictions/amazon_transcribe_streaming.json,715092,4caceff5e646,git blob,True
+GitHub,baselines/predictions/assemblyai_universal_3_pro.json,683890,c6d2b65315a8,git blob,True
+GitHub,baselines/predictions/assemblyai_universal_3_pro_streaming.json,704183,f9de8f75b90c,git blob,True
+GitHub,baselines/predictions/deepgram_nova3.json,768229,37fcdc99df86,git blob,True
+GitHub,baselines/predictions/deepgram_nova3_streaming.json,769636,b0884f396fdd,git blob,True
+GitHub,baselines/predictions/elevenlabs_scribe_v2.json,733589,fc51c9b448a1,git blob,True
+GitHub,baselines/predictions/elevenlabs_scribe_v2_realtime_streaming.json,691291,c3751a6e6d42,git blob,True
+GitHub,baselines/predictions/google_cloud_chirp_3.json,682706,cdb358a9b27f,git blob,True
+GitHub,baselines/predictions/google_cloud_chirp_3_streaming.json,689742,64a75b61f127,git blob,True
+GitHub,baselines/predictions/inworld_stt_1.json,803927,bae410672a4c,git blob,True
+GitHub,baselines/predictions/inworld_stt_1_streaming.json,570696,ef980c3848ee,git blob,True
+GitHub,baselines/predictions/modal_inkling.json,685510,2b8b7ddd5eca,git blob,True
+GitHub,baselines/predictions/modal_meta_omniasr_llm_unlimited_7b_v2.json,737082,b38cee543876,git blob,True
+GitHub,baselines/predictions/modal_nvidia_parakeet_tdt_0_6b_v3.json,710519,2967320f8125,git blob,True
+GitHub,baselines/predictions/openai_gpt_4o_transcribe.json,678244,41ff36d1fc74,git blob,True
+GitHub,baselines/predictions/openai_gpt_realtime_whisper_streaming.json,738910,41ff1bbee248,git blob,True
+GitHub,baselines/predictions/whisper_large_v3.json,698082,94f37c815bb0,git blob,True
+GitHub,baselines/results.csv,7725,d4e064384f1f,git blob,True
+GitHub,paper/voice-code-bench.tex,58036,f9414a6ad570,git blob,True
+Hugging Face,LICENSE,2254,d73bbf7bc46f,git blob,True
+Hugging Face,README.md,28135,064ddbd261f3,git blob,True
+Hugging Face,audit/verifier_audit_samples.csv,538103,8715ea3ffbeb,git blob,True
+Hugging Face,baselines/paper_results.csv,5636,700e68e3efec,git blob,True
+Hugging Face,baselines/predictions/amazon_transcribe_streaming.json,715092,4caceff5e646,git blob,True
+Hugging Face,baselines/predictions/assemblyai_universal_3_5_pro.json,674940,1886b9353391,git blob,True
+Hugging Face,baselines/predictions/assemblyai_universal_3_6_pro_streaming.json,687180,91efb95b904a,git blob,True
+Hugging Face,baselines/predictions/cartesia_ink_2_streaming.json,718142,5baeb8780663,git blob,True
+Hugging Face,baselines/predictions/deepgram_nova3.json,768229,37fcdc99df86,git blob,True
+Hugging Face,baselines/predictions/deepgram_nova3_streaming.json,769636,b0884f396fdd,git blob,True
+Hugging Face,baselines/predictions/elevenlabs_scribe_v2.json,733589,fc51c9b448a1,git blob,True
+Hugging Face,baselines/predictions/elevenlabs_scribe_v2_realtime_streaming.json,691291,c3751a6e6d42,git blob,True
+Hugging Face,baselines/predictions/google_cloud_chirp_3.json,682706,cdb358a9b27f,git blob,True
+Hugging Face,baselines/predictions/google_cloud_chirp_3_streaming.json,689742,64a75b61f127,git blob,True
+Hugging Face,baselines/predictions/inworld_stt_1.json,803927,bae410672a4c,git blob,True
+Hugging Face,baselines/predictions/inworld_stt_1_streaming.json,570696,ef980c3848ee,git blob,True
+Hugging Face,baselines/predictions/meta_muse_voice_transcribe_1_0.json,725212,8b363bcd2cf8,git blob,True
+Hugging Face,baselines/predictions/meta_muse_voice_transcribe_1_0_streaming.json,726226,044477cb9cfa,git blob,True
+Hugging Face,baselines/predictions/mistral_voxtral_mini_transcribe_2.json,693735,aa153400b6d8,git blob,True
+Hugging Face,baselines/predictions/mistral_voxtral_mini_transcribe_realtime_streaming.json,698440,f6255adcf769,git blob,True
+Hugging Face,baselines/predictions/modal_inkling.json,685510,2b8b7ddd5eca,git blob,True
+Hugging Face,baselines/predictions/modal_nvidia_parakeet_tdt_0_6b_v3.json,710519,2967320f8125,git blob,True
+Hugging Face,baselines/predictions/openai_gpt_live_transcribe_streaming.json,759969,57d54efdbc4c,git blob,True
+Hugging Face,baselines/predictions/openai_gpt_transcribe.json,704370,7586796c8ccd,git blob,True
+Hugging Face,baselines/predictions/whisper_large_v3.json,698082,94f37c815bb0,git blob,True
+Hugging Face,baselines/predictions/xai_grok_voice_transcribe_2_0.json,706736,f99f96d4951c,git blob,True
+Hugging Face,baselines/predictions/xai_grok_voice_transcribe_2_0_streaming.json,713634,5258112ed68c,git blob,True
+Hugging Face,baselines/results.csv,10395,136258cc38b4,git blob,True
+Hugging Face,data/metadata.jsonl,1068651,d830bb9767ee,git blob,True

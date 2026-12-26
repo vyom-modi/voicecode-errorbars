@@ -1,0 +1,2 @@
+accent group:        chi-square 20.2 on 4 df, p = 0.00045
+out-of-list word:    chi-square 8.0 on 1 df, p = 0.0046

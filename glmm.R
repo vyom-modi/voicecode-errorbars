@@ -1,0 +1,28 @@
+# Mixed-effects logistic model for the notebook (section 7.7). Reads outputs/long.csv, writes outputs/glmm_*.csv.
+suppressMessages(library(lme4))
+d <- read.csv("outputs/long.csv")
+d$detail <- interaction(d$rec, d$idx, drop = TRUE)
+d$difficulty <- relevel(factor(d$difficulty), ref = "standard")
+d$accent_group <- relevel(factor(d$accent_group), ref = "US general")
+d$system <- relevel(factor(d$system), ref = "deepgram_nova3")
+ctl <- glmerControl(optimizer = "bobyqa", optCtrl = list(maxfun = 2e5))
+d$domain <- factor(d$domain)
+f <- correct ~ system + difficulty + domain + accent_group + snr_db_z + words_per_min_z + has_unusual_word +
+  (1 | detail) + (1 | rec) + (1 | speaker) + (1 | etype)
+m <- glmer(f, data = d, family = binomial, control = ctl)
+co <- coef(summary(m))
+write.csv(data.frame(term = rownames(co), estimate = co[, 1], se = co[, 2], z = co[, 3], p = co[, 4]), "outputs/glmm_fixed.csv", row.names = FALSE)
+vc <- as.data.frame(VarCorr(m))
+write.csv(data.frame(group = vc$grp, sd = vc$sdcor), "outputs/glmm_random.csv", row.names = FALSE)
+m_acc <- update(m, . ~ . - accent_group)
+m_unw <- update(m, . ~ . - has_unusual_word)
+sink("outputs/glmm_lrt.txt")
+a1 <- anova(m_acc, m); a2 <- anova(m_unw, m)
+cat(sprintf("accent group:        chi-square %.1f on %d df, p = %.2g\n", a1$Chisq[2], a1$Df[2], a1$`Pr(>Chisq)`[2]))
+cat(sprintf("out-of-list word:    chi-square %.1f on %d df, p = %.2g\n", a2$Chisq[2], a2$Df[2], a2$`Pr(>Chisq)`[2]))
+sink()
+cat("fitted on", nrow(d), "verdicts,", length(unique(d$system)), "systems,", length(unique(d$detail)), "details,", length(unique(d$rec)), "recordings,",
+    length(unique(d$speaker)), "speakers,", length(unique(d$etype)), "kinds of detail\n")
+msgs <- m@optinfo$conv$lme4$messages
+cat("convergence messages:", if (is.null(msgs)) "none" else paste(msgs, collapse = " | "), "\n")
+cat("singular fit:", isSingular(m), "\n")

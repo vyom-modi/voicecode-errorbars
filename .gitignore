@@ -1,0 +1,12 @@
+# Downloaded on first run from the pinned upstream commit (about 13 MB)
+data/
+
+# Large intermediate table, rebuilt on every run
+outputs/long.csv
+
+# Browser copy of the notebook; the .ipynb is the record
+*.html
+
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
